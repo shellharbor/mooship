@@ -138,7 +138,7 @@ services:
     networks:
       - "{SLUG}"
   permissions:
-    image: alpine:3.24
+    image: alpine:3.25
     container_name: "{SLUG}_permissions"
     volumes:
       - ./public_html:/var/www/html
