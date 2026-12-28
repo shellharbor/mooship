@@ -1,4 +1,4 @@
-FROM php:8.2.35-fpm-bookworm@sha256:4d81f8b24a4b9cbe263093d5e2fbaa49647b1290193488b936f08355933a5060
+FROM php:8.2.37-fpm-bookworm@sha256:413e89b2eb1acdc34b5fa58b75af4095e1b6a9d3f27e583509b3791b6ab55cf7
 
 COPY runtime-policy.json check-runtime.php /opt/mooship/
 RUN php /opt/mooship/check-runtime.php
